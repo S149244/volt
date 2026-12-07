@@ -1,0 +1,64 @@
+Screen ID,Screen Name,Role,State,Reference Received,Dart File,Implemented,Adaptive UI Checked,Android Checked,iOS Checked,Approved
+S-01,,,,No,,No,No,No,No,No
+S-02,,,,No,,No,No,No,No,No
+S-03,,,,No,,No,No,No,No,No
+S-04,,,,No,,No,No,No,No,No
+S-05,,,,No,,No,No,No,No,No
+S-06,,,,No,,No,No,No,No,No
+S-07,,,,No,,No,No,No,No,No
+S-08,Location consent and OS permissions,All users,Implemented - pending device validation,Yes,lib/features/onboarding/presentation/screens/location_consent_screen.dart; lib/features/onboarding/presentation/screens/location_permission_rationale_screen.dart,Yes,No,No,No,No
+S-09,Privacy and data-processing notice,All users,Implemented - pending device validation,Yes,lib/features/onboarding/presentation/screens/privacy_notice_screen.dart,Yes,No,No,No,No
+S-10,Device Check,All users,Intentionally skipped for current demo; onboarding routes directly to S-11,Yes,,No,No,No,No,No
+S-11,Role-specific Home dashboard,Driver; Transporter / Coordinator; Distributor; Security Guard; Checker; Shipping / Store; Transportation Planner; VBL Finance; VBL / RJ Corp OTM Approver; Authorised VBL Business User; Multiple authorised roles,Implemented as role-specific Figma-aligned mock dashboards; role claims are seeded test data,Yes,lib/features/home/presentation/screens/role_home_screen.dart,Yes,No,No,No,No
+S-12,,,,No,,No,No,No,No,No
+S-13,,,,No,,No,No,No,No,No
+S-14,,,,No,,No,No,No,No,No
+S-15,,,,No,,No,No,No,No,No
+S-16,,,,No,,No,No,No,No,No
+S-17,,,,No,,No,No,No,No,No
+S-18,,,,No,,No,No,No,No,No
+S-19,,,,No,,No,No,No,No,No
+S-20,,,,No,,No,No,No,No,No
+S-21,,,,No,,No,No,No,No,No
+S-22,,,,No,,No,No,No,No,No
+S-23,,,,No,,No,No,No,No,No
+S-24,,,,No,,No,No,No,No,No
+S-25,,,,No,,No,No,No,No,No
+S-26,Embedded physical checks section of S-25,,,No,,No,No,No,No,No
+S-27,,,,No,,No,No,No,No,No
+S-28,,,,No,,No,No,No,No,No
+S-29,,,,No,,No,No,No,No,No
+S-30,,,,No,,No,No,No,No,No
+S-31,,,,No,,No,No,No,No,No
+S-32,,,,No,,No,No,No,No,No
+S-33,,,,No,,No,No,No,No,No
+S-34,,,,No,,No,No,No,No,No
+S-35,,,,No,,No,No,No,No,No
+S-36,,,,No,,No,No,No,No,No
+S-37,,,,No,,No,No,No,No,No
+S-38,,,,No,,No,No,No,No,No
+S-39,,,,No,,No,No,No,No,No
+S-40,,,,No,,No,No,No,No,No
+S-41,,,,No,,No,No,No,No,No
+S-42,,,,No,,No,No,No,No,No
+S-43,,,,No,,No,No,No,No,No
+S-44,,,,No,,No,No,No,No,No
+S-45,,,,No,,No,No,No,No,No
+S-46,,,,No,,No,No,No,No,No
+S-47,,,,No,,No,No,No,No,No
+S-48,,,,No,,No,No,No,No,No
+S-49,,,,No,,No,No,No,No,No
+S-50,,,,No,,No,No,No,No,No
+S-51,,,,No,,No,No,No,No,No
+S-52,,,,No,,No,No,No,No,No
+S-53,,,,No,,No,No,No,No,No
+S-54,,,,No,,No,No,No,No,No
+S-55,,,,No,,No,No,No,No,No
+S-56,,,,No,,No,No,No,No,No
+S-57,,,,No,,No,No,No,No,No
+S-58,,,,No,,No,No,No,No,No
+S-59,,,,No,,No,No,No,No,No
+S-60,,,,No,,No,No,No,No,No
+S-61,,,,No,,No,No,No,No,No
+S-62,,,,No,,No,No,No,No,No
+S-45R,Unloading Activity,Checker,,No,,No,No,No,No,No

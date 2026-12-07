@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg id="volt-svg-primary" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+                <defs>
+                  <!-- Deep Enterprise Navy Background Gradient -->
+                  <linearGradient id="v1-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" class="stop-bg-start" stop-color="#071324"/>
+                    <stop offset="55%" class="stop-bg-mid" stop-color="#0A1B36"/>
+                    <stop offset="100%" class="stop-bg-end" stop-color="#0D254C"/>
+                  </linearGradient>
+
+                  <!-- Ambient Center Glow -->
+                  <radialGradient id="v1-ambient-glow" cx="52%" cy="48%" r="50%">
+                    <stop offset="0%" class="stop-left-start" stop-color="#00E5FF" stop-opacity="0.22"/>
+                    <stop offset="55%" class="stop-right-start" stop-color="#FF5500" stop-opacity="0.08"/>
+                    <stop offset="100%" stop-color="#071324" stop-opacity="0"/>
+                  </radialGradient>
+
+                  <!-- Left Wing: Electric Cyan OTM Route Gradient -->
+                  <linearGradient id="v1-left-wing" x1="15%" y1="10%" x2="85%" y2="95%">
+                    <stop offset="0%" class="stop-left-start" stop-color="#00E5FF"/>
+                    <stop offset="65%" class="stop-left-mid" stop-color="#00B4D8"/>
+                    <stop offset="100%" class="stop-left-end" stop-color="#0066FF"/>
+                  </linearGradient>
+
+                  <!-- Left Wing Recessed Bevel Gradient -->
+                  <linearGradient id="v1-left-bevel" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#002B5B" stop-opacity="0.45"/>
+                  </linearGradient>
+
+                  <!-- Right Wing: High-Voltage Amber/Orange Dispatch Arrow Gradient -->
+                  <linearGradient id="v1-right-wing" x1="15%" y1="95%" x2="90%" y2="10%">
+                    <stop offset="0%" class="stop-right-start" stop-color="#FF5500"/>
+                    <stop offset="55%" class="stop-right-mid" stop-color="#FF8800"/>
+                    <stop offset="100%" class="stop-right-end" stop-color="#FFC700"/>
+                  </linearGradient>
+
+                  <!-- Right Wing Lower Fold Under-Highway Depth -->
+                  <linearGradient id="v1-right-fold" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" class="stop-right-fold-start" stop-color="#9A2B00"/>
+                    <stop offset="100%" class="stop-right-start" stop-color="#FF5500"/>
+                  </linearGradient>
+
+                  <!-- Inner Squircle Rim Highlight -->
+                  <linearGradient id="v1-rim-light" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" class="stop-left-start" stop-color="#00E5FF" stop-opacity="0.45"/>
+                    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+                    <stop offset="100%" class="stop-right-end" stop-color="#FFC700" stop-opacity="0.45"/>
+                  </linearGradient>
+
+                  <!-- Drop Shadow Filter for 3D Emblem Elevation -->
+                  <filter id="v1-drop-shadow" x="-15%" y="-15%" width="130%" height="130%">
+                    <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020813" flood-opacity="0.65"/>
+                  </filter>
+
+                  <!-- Clip Path for App Icon Squircle / Full Bleed -->
+                  <clipPath id="v1-icon-clip">
+                    <rect id="v1-clip-rect" x="0" y="0" width="512" height="512" rx="114" ry="114"/>
+                  </clipPath>
+                </defs>
+
+                <g clip-path="url(#v1-icon-clip)">
+                  <!-- 1. Enterprise Navy Gradient Base -->
+                  <rect id="v1-bg-rect" x="0" y="0" width="512" height="512" rx="114" ry="114" fill="url(#v1-bg-grad)"/>
+
+                  <!-- 2. Ambient Center Energy Glow -->
+                  <circle cx="256" cy="256" r="230" fill="url(#v1-ambient-glow)"/>
+
+                  <!-- 3. Subtle Isometric Logistics Route Grid & Telemetry Rings -->
+                  <g opacity="0.11" stroke="#00E5FF" stroke-width="1.25" fill="none">
+                    <circle cx="256" cy="264" r="168" stroke-dasharray="6 8"/>
+                    <circle cx="256" cy="264" r="212" stroke-opacity="0.5"/>
+                    <path d="M 0 136 L 512 136 M 0 264 L 512 264 M 0 392 L 512 392" stroke-opacity="0.4"/>
+                    <path d="M 136 0 L 136 512 M 256 0 L 256 512 M 376 0 L 376 512" stroke-opacity="0.4"/>
+                    <!-- Isometric Highway Perspective Guides -->
+                    <path d="M 64 448 L 448 64 M 64 64 L 448 448" stroke-opacity="0.25"/>
+                  </g>
+
+                  <!-- 4. Main Emblem Group with Elevation Shadow -->
+                  <g filter="url(#v1-drop-shadow)">
+                    
+                    <!-- LEFT WING: Electric Cyan OTM Supply-Chain Route Wing -->
+                    <!-- Forms left side of 'V' while its right contour carves the top-left of the negative-space lightning bolt -->
+                    <path d="M 94 124&#10;                             L 184 124&#10;                             C 194 124, 201 129, 205 138&#10;                             L 254 242&#10;                             L 216 266&#10;                             L 256 356&#10;                             L 222 414&#10;                             C 217 422, 207 422, 202 413&#10;                             L 88 144&#10;                             C 83 133, 86 124, 94 124 Z" fill="url(#v1-left-wing)"/>
+
+                    <!-- Left Wing Inner Chamfer / 3D Highway Lane Highlight -->
+                    <path d="M 102 132 L 178 132 L 242 268 L 214 285 L 102 132 Z" fill="url(#v1-left-bevel)" opacity="0.35"/>
+
+                    <!-- OTM 3-Node Interconnected Telemetry Circuit (Embedded inside Left Wing) -->
+                    <!-- Connecting Route Line: Origin (Node 1) -> Hub (Node 2) -> Final Mile (Node 3) -->
+                    <path d="M 144 166 L 182 246 L 215 330" stroke="#071324" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.65"/>
+                    <path d="M 144 166 L 182 246 L 215 330" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+                    <!-- OTM Node 1: Order Release (Top-Left) -->
+                    <circle cx="144" cy="166" r="15" fill="#071324"/>
+                    <circle cx="144" cy="166" r="10.5" fill="#FFFFFF"/>
+                    <circle cx="144" cy="166" r="5" class="fill-left-accent" fill="#00E5FF"/>
+
+                    <!-- OTM Node 2: Shipment Waypoint / Cross-Dock (Mid-Left) -->
+                    <circle cx="182" cy="246" r="13.5" fill="#071324"/>
+                    <circle cx="182" cy="246" r="9" fill="#FFFFFF"/>
+                    <circle cx="182" cy="246" r="4.2" class="fill-left-accent" fill="#00E5FF"/>
+
+                    <!-- OTM Node 3: Destination Telemetry Sync (Bottom-Left Apex) -->
+                    <circle cx="215" cy="330" r="12.5" fill="#071324"/>
+                    <circle cx="215" cy="330" r="8" fill="#FFFFFF"/>
+                    <circle cx="215" cy="330" r="3.8" class="fill-left-accent" fill="#00E5FF"/>
+
+                    <!-- RIGHT WING UNDER-FOLD: 3D Overpass Bridge Depth -->
+                    <path d="M 244 416&#10;                             L 276 346&#10;                             L 322 362&#10;                             L 270 422&#10;                             C 260 432, 246 426, 244 416 Z" fill="url(#v1-right-fold)"/>
+
+                    <!-- RIGHT WING: High-Voltage Amber/Gold Forward Dispatch Arrow -->
+                    <!-- Sweeps from bottom apex up-right into a razor-sharp logistics dispatch arrowhead, carving the lightning negative space on its inner left edge -->
+                    <path d="M 244 416&#10;                             L 288 268&#10;                             L 246 244&#10;                             L 326 140&#10;                             L 286 140&#10;                             C 278 140, 275 131, 281 125&#10;                             L 408 102&#10;                             C 418 100, 426 109, 422 119&#10;                             L 382 242&#10;                             C 379 250, 369 250, 365 242&#10;                             L 350 206&#10;                             L 270 420&#10;                             C 262 430, 246 426, 244 416 Z" fill="url(#v1-right-wing)"/>
+
+                    <!-- Right Wing Aerodynamic Speed Highlight -->
+                    <path d="M 288 268 L 408 108 L 368 186 L 270 418 L 246 414 L 288 268 Z" fill="#FFFFFF" opacity="0.18"/>
+
+                    <!-- Electric Micro-Spark Accent inside Negative Space Channel -->
+                    <polygon points="268,236 232,258 260,262 246,304 282,276 254,272" fill="#FFFFFF" opacity="0.92"/>
+                  </g>
+
+                  <!-- 5. Optional Construction Geometry Overlay (Toggled via Header Button) -->
+                  
+
+                  <!-- 6. Outer App Store Squircle Rim Light -->
+                  <rect id="v1-rim-rect" x="3" y="3" width="506" height="506" rx="111" ry="111" fill="none" stroke="url(#v1-rim-light)" stroke-width="3"/>
+                </g>
+              </svg>
